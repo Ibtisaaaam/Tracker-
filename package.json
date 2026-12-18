@@ -1,0 +1,69 @@
+{
+  "name": "decentralized-voting-truffle",
+  "version": "1.0.0",
+  "description": "Blockchain-based decentralized voting system with Truffle",
+  "main": "truffle-config.js",
+  "scripts": {
+    "dev": "react-scripts start",
+    "dev:host": "HOST=0.0.0.0 react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "compile": "truffle compile",
+    "migrate": "truffle migrate",
+    "migrate:reset": "truffle migrate --reset",
+    "migrate:dev": "truffle migrate --network development",
+    "migrate:ganache": "truffle migrate --network ganache --reset",
+    "migrate:sepolia": "truffle migrate --network sepolia",
+    "migrate:mumbai": "truffle migrate --network polygon_mumbai",
+    "test:truffle": "truffle test",
+    "console": "truffle console",
+    "console:dev": "truffle console --network development",
+    "ganache": "ganache-cli -p 8545 -m \"your mnemonic phrase here\"",
+    "verify": "truffle run verify",
+    "start": "react-app-rewired start",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [
+    "blockchain",
+    "voting",
+    "ethereum",
+    "truffle",
+    "solidity",
+    "dapp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "mongoose": "^7.6.0",
+    "multer": "^2.0.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "web3": "^4.3.0"
+  },
+  "devDependencies": {
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "concurrently": "^8.2.0",
+    "dotenv": "^16.6.1",
+    "ganache-cli": "^6.12.2",
+    "react-app-rewired": "^2.2.1",
+    "truffle": "^5.11.5",
+    "truffle-plugin-verify": "^0.6.7"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

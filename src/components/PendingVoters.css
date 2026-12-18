@@ -1,0 +1,165 @@
+.pending-voters {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 20px 0;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.pending-voters-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.pending-voters-header h3 {
+    color: white;
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+.btn-refresh {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.btn-refresh:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn-refresh:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.no-pending {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+}
+
+.no-pending p {
+    color: white;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.pending-voters-list {
+    display: grid;
+    gap: 16px;
+}
+
+.pending-voter-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.3s ease;
+}
+
+.pending-voter-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.voter-info {
+    flex: 1;
+    display: grid;
+    gap: 8px;
+}
+
+.info-row {
+    display: flex;
+    gap: 12px;
+}
+
+.info-row .label {
+    font-weight: 600;
+    color: #667eea;
+    min-width: 80px;
+}
+
+.info-row .value {
+    color: #333;
+}
+
+.wallet-address {
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+.voter-actions {
+    display: flex;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.voter-actions .btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.btn-approve {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    color: white;
+}
+
+.btn-approve:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(17, 153, 142, 0.4);
+}
+
+.btn-reject {
+    background: linear-gradient(135deg, #eb3349 0%, #f45c43 100%);
+    color: white;
+}
+
+.btn-reject:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(235, 51, 73, 0.4);
+}
+
+.voter-actions .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.loading-spinner {
+    text-align: center;
+    padding: 40px;
+    color: white;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .pending-voter-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .voter-actions {
+        width: 100%;
+    }
+
+    .voter-actions .btn {
+        flex: 1;
+    }
+}

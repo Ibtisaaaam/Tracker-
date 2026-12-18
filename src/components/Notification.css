@@ -1,0 +1,85 @@
+.notification {
+  position: fixed;
+  top: 2rem;
+  right: 2rem;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+  animation: slideIn 0.3s ease-out;
+  z-index: 1000;
+  min-width: 300px;
+  max-width: 400px;
+}
+
+.notification.success {
+  background: rgba(34, 197, 94, 0.95);
+  border: 2px solid #4ade80;
+}
+
+.notification.error {
+  background: rgba(239, 68, 68, 0.95);
+  border: 2px solid #f87171;
+}
+
+.notification.info {
+  background: rgba(59, 130, 246, 0.95);
+  border: 2px solid #60a5fa;
+}
+
+.notification-icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+.notification-message {
+  flex: 1;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.notification-close {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.notification-close:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .notification {
+    top: 1rem;
+    right: 1rem;
+    left: 1rem;
+    min-width: auto;
+    max-width: none;
+  }
+}
